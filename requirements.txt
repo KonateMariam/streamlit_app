@@ -1,0 +1,6 @@
+streamlit
+whisper
+deep-translator
+numpy
+ffmpeg-python
+av
